@@ -1,72 +1,107 @@
 # ![CI logo](https://codeinstitute.s3.amazonaws.com/fullstack/ci_logo_small.png)
+## Dataset Content
 
-## Template Instructions
+The original dataset used in this project was sourced from Kaggle and is known as the **Student Performance Dataset**.  
+This is a pre-cleaned dataset used for educational data analysis.
 
-Welcome,
+The dataset contains the following variables:
 
-This is the Code Institute student template for the Data Analytics capstone project. We have preinstalled all of the tools you need to get started. It's perfectly okay to use this template as the basis for your project submissions. Click the `Use this template` button above to get started.
+- Hours Studied  
+- Previous Scores  
+- Extracurricular Activities  
+- Sleep Hours  
+- Sample Question Papers Practiced  
+- Performance Index  
 
-You can safely delete the Template Instructions section of this README.md file and modify the remaining paragraphs for your own project. Please do read the Template Instructions at least once, though! It contains some important information about the IDE and the extensions we use.
+---
 
-## How to use this repo
+## Project Objectives
 
-1. Use this template to create your GitHub project repo. Click the **Use this template** button, then click **Create a new repository**.
+The aim of this project is to:
 
-1. Copy the URL of your repository to your clipboard.
+- Implement a basic ETL (Extract, Transform, Load) pipeline  
+- Identify behaviours linked to higher student performance  
+- Support students through evidence-based insights  
+- Use data to inform academic support strategies  
+- Apply Python data analysis libraries in a structured workflow  
 
-1. In VS Code, select **File** -> **Open Folder**.
+---
 
-1. Select your `vscode-projects` folder, then click the **Select Folder** button on Windows, or the **Open** button on Mac.
+## Hypothesis and How to Validate
 
-1. From the top menu in VS Code, select **Terminal** > **New Terminal** to open the terminal.
+The general hypothesis is that student performance is influenced by study habits and lifestyle factors.
 
-1. In the terminal, type `git clone` followed by the URL of your GitHub repository. Then hit **Enter**. This command will download all the files in your GitHub repository into your vscode-projects folder.
+The key hypotheses are:
 
-1. In VS Code, select **File** > **Open Folder** again.
+- Students who study more hours tend to have a higher Performance Index  
+- Students who get adequate sleep (7–9 hours) have a higher Performance Index than those who do not  
+- Students who take part in extracurricular activities perform differently compared to those who do not  
 
-1. This time, navigate to and select the folder for the project you just downloaded. Then, click **Select Folder**.
+These hypotheses are validated using:
 
-1. A virtual environment is necessary when working with Python projects to ensure each project's dependencies are kept separate from each other. You need to create your virtual environment, also called a venv, and then ensure that it is activated any time you return to your workspace.
-Click the gear icon in the lower left-hand corner of the screen to open the Manage menu and select **Command Palette** to open the VS Code command palette.
+- Descriptive statistics  
+- Correlation analysis  
+- Data visualisations such as bar charts, line plots, histograms, and boxplots  
 
-1. In the command palette, type: *create environment* and select **Python: Create Environment…**
+---
 
-1. Choose **Venv** from the dropdown list.
+## Project Plan
 
-1. Choose the Python version you installed earlier. Currently, we recommend Python 3.12.8
+- The dataset was extracted from a CSV file into a Pandas DataFrame  
+- Data inspection was carried out to check for missing values and duplicates  
+- Duplicate records were identified and removed  
+- Feature engineering was applied to classify adequate sleep (7–9 hours)  
+- The cleaned dataset was then used for exploratory analysis and visualisation  
+- Visual outputs were used to draw conclusions against the hypotheses  
 
-1. **DO NOT** click the box next to `requirements.txt`, as you need to do more steps before you can install your dependencies. Click **OK**.
+---
 
-1. You will see a `.venv` folder appear in the file explorer pane to show that the virtual environment has been created.
+## The Rationale to Map the Business Requirements to the Data Visualisations
 
-1. **Important**: Note that the `.venv` folder is in the `.gitignore` file so that Git won't track it.
+- Visualisations were designed to explore relationships between study behaviours and performance  
+- Key features such as Hours Studied, Sleep Hours, and Previous Scores were prioritised  
+- Less influential variables were analysed with lower emphasis  
+- Charts were used to support evidence-based conclusions  
 
-1. Return to the terminal by clicking on the TERMINAL tab, or click on the **Terminal** menu and choose **New Terminal** if no terminal is currently open.
+---
 
-1. In the terminal, use the command below to install your dependencies. This may take several minutes.
+## Analysis Techniques Used
 
- ```console
- pip3 install -r requirements.txt
- ```
+- ETL pipeline for data extraction, cleaning, and transformation  
+- Exploratory data analysis to summarise key characteristics of the dataset  
+- Descriptive analysis to identify trends and averages  
+- Correlation analysis to measure relationships between variables  
+- Data visualisation to communicate insights clearly  
+- Generative AI tools were used selectively to assist with debugging and code optimisation  
 
-1. Open the `jupyter_notebooks` directory, and click on the notebook you want to open.
+---
 
-1. Click the **kernel** button and choose **Python Environments**.
+## Unfixed Bugs
 
-Note that the kernel says `Python 3.12.8` as it inherits from the venv, so it will be Python-3.12.8 if that is what is installed on your PC. To confirm this, you can use the command below in a notebook code cell.
+- Some visualisations do not display correctly on GitHub  
 
-```console
-! python --version
-```
+---
 
-## Deployment Reminders
+## Development Roadmap
 
-* Set the `.python-version` Python version to a [Heroku-22](https://devcenter.heroku.com/articles/python-support#supported-runtimes) stack currently supported version that closest matches what you used in this project.
-* The project can be deployed to Heroku using the following steps.
+Challenges faced during development:
 
-1. Log in to Heroku and create an App
-2. At the **Deploy** tab, select **GitHub** as the deployment method.
-3. Select your repository name and click **Search**. Once it is found, click **Connect**.
-4. Select the branch you want to deploy, then click **Deploy Branch**.
-5. The deployment process should happen smoothly if all deployment files are fully functional. Click the button **Open App** at the top of the page to access your App.
-6. If the slug size is too large, then add large files not required for the app to the `.slugignore` file.
+- Working with a large dataset  
+- Identifying which variables produced meaningful insights  
+- Managing documentation alongside deadlines  
+
+Future improvements include:
+
+- Improving handling of larger datasets  
+- Enhancing data transformation techniques  
+- Expanding feature engineering and statistical analysis  
+
+---
+
+## Main Data Analysis Libraries
+
+- NumPy  
+- Pandas  
+- Matplotlib  
+- Seaborn  
+- Plotly  
